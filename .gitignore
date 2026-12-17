@@ -1,0 +1,10 @@
+# Terraform working files
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfplan
+
+# Variable files can hold secrets
+*.tfvars
+!example.tfvars
